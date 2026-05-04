@@ -1,0 +1,3954 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6cadd35ae9a8cd69298472f5fdd18c76 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-dvf/0.3.0/leaflet-dvf.markers.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6cadd35ae9a8cd69298472f5fdd18c76" ></div>
+        
+    
+<div style="position: fixed; bottom: 30px; left: 30px; width: 260px;
+     background-color: white; border:2px solid grey; z-index:9999; font-size:12px; padding: 10px;">
+<b>Legend</b><br><br>
+<span style='color:red;'>▲</span> Sanford Site<br>
+<span style='color:orange;'>▲</span> Crossroads<br>
+<span style='color:black;'>●</span> Disposal Outlet<br>
+<span style='color:gray;'>■</span> WWTP (lighter = smaller DTPD)<br>
+<span style='color:dimgray;'>■</span> WWTP (darker = larger DTPD)<br><br>
+<b>Radius Layers</b><br>
+Red: Sanford<br>
+Yellow: Crossroads
+</div>
+</body>
+<script>
+    
+    
+            var map_6cadd35ae9a8cd69298472f5fdd18c76 = L.map(
+                "map_6cadd35ae9a8cd69298472f5fdd18c76",
+                {
+                    center: [43.5, -70.5],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_632d25f70fde836ea86cd2fa4a84a832 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_632d25f70fde836ea86cd2fa4a84a832.addTo(map_6cadd35ae9a8cd69298472f5fdd18c76);
+        
+    
+            var feature_group_bfde9c8f0f7ea2d06c810f03caa3b750 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_232ec3627e4c4d2fb1b06e2b09296094 = L.circle(
+                [44.71885681720146, -69.85364914602133],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 241401, "stroke": true, "weight": 3}
+            ).addTo(feature_group_bfde9c8f0f7ea2d06c810f03caa3b750);
+        
+    
+            feature_group_bfde9c8f0f7ea2d06c810f03caa3b750.addTo(map_6cadd35ae9a8cd69298472f5fdd18c76);
+        
+    
+            var feature_group_99041386c1f820b4161704b0671b13cd = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_4d035f495f1928ba5691c03c734590d4 = L.circle(
+                [44.71885681720146, -69.85364914602133],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 160934, "stroke": true, "weight": 3}
+            ).addTo(feature_group_99041386c1f820b4161704b0671b13cd);
+        
+    
+            feature_group_99041386c1f820b4161704b0671b13cd.addTo(map_6cadd35ae9a8cd69298472f5fdd18c76);
+        
+    
+            var feature_group_dee0094d1819937c9674d839e5ff145d = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_d70b9ec8e995fca36b6af0b3fd3f816a = L.circle(
+                [43.413919577677476, -70.72494354660309],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 241401, "stroke": true, "weight": 3}
+            ).addTo(feature_group_dee0094d1819937c9674d839e5ff145d);
+        
+    
+            feature_group_dee0094d1819937c9674d839e5ff145d.addTo(map_6cadd35ae9a8cd69298472f5fdd18c76);
+        
+    
+            var feature_group_f0ea1e7cab6960dcd477ae25ea09f50a = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_eebc8df06f75e75d39c0fab2aeabd8f8 = L.circle(
+                [43.413919577677476, -70.72494354660309],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.25, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 160934, "stroke": true, "weight": 3}
+            ).addTo(feature_group_f0ea1e7cab6960dcd477ae25ea09f50a);
+        
+    
+            feature_group_f0ea1e7cab6960dcd477ae25ea09f50a.addTo(map_6cadd35ae9a8cd69298472f5fdd18c76);
+        
+    
+            var feature_group_dc0831b526ac56d7bfdf9931dc6ee927 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var regular_polygon_marker_ae90a6d4c75b39fcc647fc5bf828e5b1 = new L.RegularPolygonMarker(
+                [43.02942360300953, -71.2049544770408],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#505050",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_fca5e698146e9890d09b11ce8bbf394a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1faa054852782c17bbf392c2f3da9190 = $(`<div id="html_1faa054852782c17bbf392c2f3da9190" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>0</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Lowell Regional Wastewater Utility</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Lowell</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>23.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.029424</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.204954</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_fca5e698146e9890d09b11ce8bbf394a.setContent(html_1faa054852782c17bbf392c2f3da9190);
+            
+        
+
+        regular_polygon_marker_ae90a6d4c75b39fcc647fc5bf828e5b1.bindPopup(popup_fca5e698146e9890d09b11ce8bbf394a)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_e2f7afad34b66c11c13ecc3fb14bdc71 = new L.RegularPolygonMarker(
+                [42.71578063846908, -71.12869618664853],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#5d5d5d",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_3c3902c9455bae1d2985938dde1ee061 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_db151854caa41fac3ad320a8ea33de27 = $(`<div id="html_db151854caa41fac3ad320a8ea33de27" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>1</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Greater Lawrence Sanitary District</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>North Andover</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>21.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.715781</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.128696</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_3c3902c9455bae1d2985938dde1ee061.setContent(html_db151854caa41fac3ad320a8ea33de27);
+            
+        
+
+        regular_polygon_marker_e2f7afad34b66c11c13ecc3fb14bdc71.bindPopup(popup_3c3902c9455bae1d2985938dde1ee061)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_e2145d39cf58546ec9883bf7e2cb7234 = new L.RegularPolygonMarker(
+                [42.94465794125136, -71.45804571542594],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#636363",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_c82e903a0ca14b650617c347d2a0d8fc = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_eb8671aec8b470422f371860b944b99b = $(`<div id="html_eb8671aec8b470422f371860b944b99b" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>2</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Manchester WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Manchester</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>20.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.944658</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.458046</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_c82e903a0ca14b650617c347d2a0d8fc.setContent(html_eb8671aec8b470422f371860b944b99b);
+            
+        
+
+        regular_polygon_marker_e2145d39cf58546ec9883bf7e2cb7234.bindPopup(popup_c82e903a0ca14b650617c347d2a0d8fc)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_ff42fbc5d62f3d2fd5e6e592ec024deb = new L.RegularPolygonMarker(
+                [42.528117931576304, -70.87706418478247],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#676767",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_5303dbb68fe4a028faaf41b7414e727f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_dbc478c9bdde6158eb749a56b22d339c = $(`<div id="html_dbc478c9bdde6158eb749a56b22d339c" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>3</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>South Essex Sewerage District.</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Salem</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>19.4</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.528118</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.877064</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_5303dbb68fe4a028faaf41b7414e727f.setContent(html_dbc478c9bdde6158eb749a56b22d339c);
+            
+        
+
+        regular_polygon_marker_ff42fbc5d62f3d2fd5e6e592ec024deb.bindPopup(popup_5303dbb68fe4a028faaf41b7414e727f)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_a3057c18122845c91c9f2736656e270e = new L.RegularPolygonMarker(
+                [42.473533864166356, -70.97525960196073],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#707070",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_8a6ea28a7f1dd0ded8666ddd7854049a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_c95448006f1d422e4381d99e81e986c6 = $(`<div id="html_c95448006f1d422e4381d99e81e986c6" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>4</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Lynn Water and Sewer Commission</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Lynn</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>18.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.473534</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.97526</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_8a6ea28a7f1dd0ded8666ddd7854049a.setContent(html_c95448006f1d422e4381d99e81e986c6);
+            
+        
+
+        regular_polygon_marker_a3057c18122845c91c9f2736656e270e.bindPopup(popup_8a6ea28a7f1dd0ded8666ddd7854049a)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_28edcd52272ca1ff8e1be2c08e1829cd = new L.RegularPolygonMarker(
+                [44.076928939248276, -70.20501810905387],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#777777",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_bafa33b8cf87714c800501662a8953fb = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_557c1209efc12b58f5a4cbe970b980fb = $(`<div id="html_557c1209efc12b58f5a4cbe970b980fb" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>5</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Lewiston Auburn WWTP</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Lewiston</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>17.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.076929</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.205018</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_bafa33b8cf87714c800501662a8953fb.setContent(html_557c1209efc12b58f5a4cbe970b980fb);
+            
+        
+
+        regular_polygon_marker_28edcd52272ca1ff8e1be2c08e1829cd.bindPopup(popup_bafa33b8cf87714c800501662a8953fb)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_085478a41baa7bf39ee47f2e5f6fd87e = new L.RegularPolygonMarker(
+                [43.073243193408736, -70.74093239823542],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#959595",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_5befd169b20d9345acadd085ae21ceaa = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_fbc2c07f357b26c039d6507ecedd6fa8 = $(`<div id="html_fbc2c07f357b26c039d6507ecedd6fa8" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>6</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Portsmouth WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Portsmouth</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>12.3</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.073243</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.740932</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_5befd169b20d9345acadd085ae21ceaa.setContent(html_fbc2c07f357b26c039d6507ecedd6fa8);
+            
+        
+
+        regular_polygon_marker_085478a41baa7bf39ee47f2e5f6fd87e.bindPopup(popup_5befd169b20d9345acadd085ae21ceaa)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_153f49c32f21b20aaf9eb1ba9a0ecb79 = new L.RegularPolygonMarker(
+                [43.12711930659826, -71.46075785962192],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#979797",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_08fd2dbb054eff31e197a73fd20e7aaa = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_cf14d0b0c925d5ef8361009827a753ef = $(`<div id="html_cf14d0b0c925d5ef8361009827a753ef" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>7</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Allenstown Regional WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Suncook</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>12.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.127119</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.460758</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_08fd2dbb054eff31e197a73fd20e7aaa.setContent(html_cf14d0b0c925d5ef8361009827a753ef);
+            
+        
+
+        regular_polygon_marker_153f49c32f21b20aaf9eb1ba9a0ecb79.bindPopup(popup_08fd2dbb054eff31e197a73fd20e7aaa)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_2bd8c35f4ce69851fd4864fdf991afa0 = new L.RegularPolygonMarker(
+                [42.81387185224372, -71.47659573242865],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#979797",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_207dc08f96e46c38d9442b618c781e6a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ee70f64f5c2df22cdb044344490a5c72 = $(`<div id="html_ee70f64f5c2df22cdb044344490a5c72" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>8</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Merrimack WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Merrimack</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>12.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.813872</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.476596</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_207dc08f96e46c38d9442b618c781e6a.setContent(html_ee70f64f5c2df22cdb044344490a5c72);
+            
+        
+
+        regular_polygon_marker_2bd8c35f4ce69851fd4864fdf991afa0.bindPopup(popup_207dc08f96e46c38d9442b618c781e6a)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_efd415d714fa303953e7e422ef4d5df0 = new L.RegularPolygonMarker(
+                [42.76281789276995, -71.06200488521738],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#a1a1a1",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_c321fcb27f93e4664612c800249ef73e = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_eeed3aae2b0cef1a8f0d23afc731f834 = $(`<div id="html_eeed3aae2b0cef1a8f0d23afc731f834" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>9</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Haverhill Sewer Collection System</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Haverhill</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>10.5</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.762818</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.062005</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_c321fcb27f93e4664612c800249ef73e.setContent(html_eeed3aae2b0cef1a8f0d23afc731f834);
+            
+        
+
+        regular_polygon_marker_efd415d714fa303953e7e422ef4d5df0.bindPopup(popup_c321fcb27f93e4664612c800249ef73e)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_e9ae1d1d9870e819dd23c9899a89b687 = new L.RegularPolygonMarker(
+                [43.673612080821805, -70.25366177121299],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#a4a4a4",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_e5a626e3cca74bd85bec21f5946379d1 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_c2f0f41d484abfb5a97d681ae69faa16 = $(`<div id="html_c2f0f41d484abfb5a97d681ae69faa16" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>10</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Portland East End WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Portland</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>10.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.673612</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.253662</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_e5a626e3cca74bd85bec21f5946379d1.setContent(html_c2f0f41d484abfb5a97d681ae69faa16);
+            
+        
+
+        regular_polygon_marker_e9ae1d1d9870e819dd23c9899a89b687.bindPopup(popup_e5a626e3cca74bd85bec21f5946379d1)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_dd14240bf76761bcf72245efd7cf786b = new L.RegularPolygonMarker(
+                [43.49386926111819, -70.45639395425339],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#b8b8b8",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_a260dfe6dea6df7f32ce6a938025e830 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_b16942cb3a2bef7a30791c4c39e0422e = $(`<div id="html_b16942cb3a2bef7a30791c4c39e0422e" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>11</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Biddeford WWTP</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Biddeford</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>7.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.493869</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.456394</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_a260dfe6dea6df7f32ce6a938025e830.setContent(html_b16942cb3a2bef7a30791c4c39e0422e);
+            
+        
+
+        regular_polygon_marker_dd14240bf76761bcf72245efd7cf786b.bindPopup(popup_a260dfe6dea6df7f32ce6a938025e830)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_db0d6d12f8c6efb836a085f2910f3368 = new L.RegularPolygonMarker(
+                [44.527512511265584, -69.6540874135777],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#bbbbbb",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_4fe193e2178113c2409043b9ebe1b24b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_29c658d1cfc3d6bcd66869ca1288eae2 = $(`<div id="html_29c658d1cfc3d6bcd66869ca1288eae2" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>12</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Kennebec WWTP</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Kennebec</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>6.5</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.527513</td>     </tr>     <tr>       <th>Longitude</th>       <td>-69.654087</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_4fe193e2178113c2409043b9ebe1b24b.setContent(html_29c658d1cfc3d6bcd66869ca1288eae2);
+            
+        
+
+        regular_polygon_marker_db0d6d12f8c6efb836a085f2910f3368.bindPopup(popup_4fe193e2178113c2409043b9ebe1b24b)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_10dc8dae0afdb21d904e362cc3333dba = new L.RegularPolygonMarker(
+                [43.13674875284013, -70.9035623289253],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#bebebe",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_2a179ff564f78f86c551e6ae57fc972d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9217d6f0a594bd6773070e1d58b8bdae = $(`<div id="html_9217d6f0a594bd6773070e1d58b8bdae" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>13</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Durham WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Durham</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>6.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.136749</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.903562</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_2a179ff564f78f86c551e6ae57fc972d.setContent(html_9217d6f0a594bd6773070e1d58b8bdae);
+            
+        
+
+        regular_polygon_marker_10dc8dae0afdb21d904e362cc3333dba.bindPopup(popup_2a179ff564f78f86c551e6ae57fc972d)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_e48478001b8e8f1c4964270644689d69 = new L.RegularPolygonMarker(
+                [42.74768059586333, -71.44406888658722],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#c2c2c2",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_585a400061cbd75355a46fbd240979d3 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_6cbac50ee8346da57c6eea561eb5e545 = $(`<div id="html_6cbac50ee8346da57c6eea561eb5e545" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>14</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Nashua WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Nashua</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>5.5</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.747681</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.444069</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_585a400061cbd75355a46fbd240979d3.setContent(html_6cbac50ee8346da57c6eea561eb5e545);
+            
+        
+
+        regular_polygon_marker_e48478001b8e8f1c4964270644689d69.bindPopup(popup_585a400061cbd75355a46fbd240979d3)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_a9ba610310912e0d25e2de4580230bed = new L.RegularPolygonMarker(
+                [42.60201058286258, -71.28479376948316],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#c5c5c5",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_9f3557551ddfab3b87429024af835ac6 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_16ac04073350866de4a095075bfc487d = $(`<div id="html_16ac04073350866de4a095075bfc487d" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>15</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Town of Billerica Wastewater Department.</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Billerica</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>5.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.602011</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.284794</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_9f3557551ddfab3b87429024af835ac6.setContent(html_16ac04073350866de4a095075bfc487d);
+            
+        
+
+        regular_polygon_marker_a9ba610310912e0d25e2de4580230bed.bindPopup(popup_9f3557551ddfab3b87429024af835ac6)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_bbd4f80fa8f6b3e37b6af239c87ee192 = new L.RegularPolygonMarker(
+                [43.49610280033846, -70.44201317725903],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#cacaca",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_623db79cbe5d7fbf97e04aebb652bd2e = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_103a9ed7ad06f0fb7934b9f616d539d9 = $(`<div id="html_103a9ed7ad06f0fb7934b9f616d539d9" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>16</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>City of Saco Water Resource Recovery Division</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Saco</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>4.2</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.496103</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.442013</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_623db79cbe5d7fbf97e04aebb652bd2e.setContent(html_103a9ed7ad06f0fb7934b9f616d539d9);
+            
+        
+
+        regular_polygon_marker_bbd4f80fa8f6b3e37b6af239c87ee192.bindPopup(popup_623db79cbe5d7fbf97e04aebb652bd2e)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_ac1a1fb1281e71066605dff3565ac8da = new L.RegularPolygonMarker(
+                [43.1817056601992, -71.52150604244913],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#cccccc",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_e573e7ee24793490d38bd2a76708484a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_115f177f447992a630579a8bd364c845 = $(`<div id="html_115f177f447992a630579a8bd364c845" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>17</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Concord Hall Street WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Concord</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>4.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.181706</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.521506</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_e573e7ee24793490d38bd2a76708484a.setContent(html_115f177f447992a630579a8bd364c845);
+            
+        
+
+        regular_polygon_marker_ac1a1fb1281e71066605dff3565ac8da.bindPopup(popup_e573e7ee24793490d38bd2a76708484a)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_01ad48efc9027872f59d12f18cdba4a0 = new L.RegularPolygonMarker(
+                [43.767895491147335, -71.68578602709398],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#cccccc",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_b21916398bf4159dc0cbae6c2343fd17 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_3e62abee6316c8d5b090a90306181b9a = $(`<div id="html_3e62abee6316c8d5b090a90306181b9a" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>18</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Plymouth Village Water &amp; Sewer</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Plymouth</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>4.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.767895</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.685786</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_b21916398bf4159dc0cbae6c2343fd17.setContent(html_3e62abee6316c8d5b090a90306181b9a);
+            
+        
+
+        regular_polygon_marker_01ad48efc9027872f59d12f18cdba4a0.bindPopup(popup_b21916398bf4159dc0cbae6c2343fd17)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_31172016dfd64ed10614f17caa8af05d = new L.RegularPolygonMarker(
+                [42.354583327586944, -71.49354970989737],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#d3d3d3",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_a2d932149805359bf37a13e6c9d4e05b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_10b993c50fe5e1fe29e605968ec23691 = $(`<div id="html_10b993c50fe5e1fe29e605968ec23691" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>19</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Marlborough Easterley</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Marlborough</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>2.8</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.354583</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.49355</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_a2d932149805359bf37a13e6c9d4e05b.setContent(html_10b993c50fe5e1fe29e605968ec23691);
+            
+        
+
+        regular_polygon_marker_31172016dfd64ed10614f17caa8af05d.bindPopup(popup_a2d932149805359bf37a13e6c9d4e05b)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_997cfbdfdd10821237bb344cdc80e1fe = new L.RegularPolygonMarker(
+                [43.325089041554556, -70.58397981509175],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#d3d3d3",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_d5b73e01f80a88990f0691ba73d8312a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_f07b0d668b49cb1097ff6610076dfc3c = $(`<div id="html_f07b0d668b49cb1097ff6610076dfc3c" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>20</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Wells WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Wells</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>2.8</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.325089</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.58398</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_d5b73e01f80a88990f0691ba73d8312a.setContent(html_f07b0d668b49cb1097ff6610076dfc3c);
+            
+        
+
+        regular_polygon_marker_997cfbdfdd10821237bb344cdc80e1fe.bindPopup(popup_d5b73e01f80a88990f0691ba73d8312a)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_a013ac393bb45804ae734a3d4fd1954b = new L.RegularPolygonMarker(
+                [43.52808642206984, -70.92488536994797],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#d7d7d7",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_811cb39cc258bda7e622e9c3d16011c5 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_6c6dda8264832603853e07975a563e2c = $(`<div id="html_6c6dda8264832603853e07975a563e2c" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>21</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Dover WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Dover</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>2.2</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.528086</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.924885</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_811cb39cc258bda7e622e9c3d16011c5.setContent(html_6c6dda8264832603853e07975a563e2c);
+            
+        
+
+        regular_polygon_marker_a013ac393bb45804ae734a3d4fd1954b.bindPopup(popup_811cb39cc258bda7e622e9c3d16011c5)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_b2d6befb2c316681e513ff4318a46c06 = new L.RegularPolygonMarker(
+                [43.638019476961254, -70.25736331171161],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#d7d7d7",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_3278cc49cacc2c59d9636c2f087a505b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_920f7a9e677d5b2726ea4c277b922416 = $(`<div id="html_920f7a9e677d5b2726ea4c277b922416" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>22</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>South Portland Water Resources</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>South Portland</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>2.2</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.638019</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.257363</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_3278cc49cacc2c59d9636c2f087a505b.setContent(html_920f7a9e677d5b2726ea4c277b922416);
+            
+        
+
+        regular_polygon_marker_b2d6befb2c316681e513ff4318a46c06.bindPopup(popup_3278cc49cacc2c59d9636c2f087a505b)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_fa2223cec1f3ec64be67b692c4d2f0d1 = new L.RegularPolygonMarker(
+                [44.02538352256948, -71.11986787266117],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#d7d7d7",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_f7a5a7e66905490e0478c7ebb3eba373 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_09e9fe3498528df7c24dd735c51cd032 = $(`<div id="html_09e9fe3498528df7c24dd735c51cd032" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>23</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>North Conway WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>North Conway</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>2.2</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.025384</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.119868</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_f7a5a7e66905490e0478c7ebb3eba373.setContent(html_09e9fe3498528df7c24dd735c51cd032);
+            
+        
+
+        regular_polygon_marker_fa2223cec1f3ec64be67b692c4d2f0d1.bindPopup(popup_f7a5a7e66905490e0478c7ebb3eba373)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_4fdb7b7ba0c083c5d996383b372d328f = new L.RegularPolygonMarker(
+                [42.72101219605305, -70.64522425028522],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#d9d9d9",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_1ca02bfc1e9be4ddb1d686fac5674ae1 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1b256ca0ecd9525a02ecef512fea66a6 = $(`<div id="html_1b256ca0ecd9525a02ecef512fea66a6" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>24</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Gloucester City Engineer s Office</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Gloucester</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>2.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.721012</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.645224</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_1ca02bfc1e9be4ddb1d686fac5674ae1.setContent(html_1b256ca0ecd9525a02ecef512fea66a6);
+            
+        
+
+        regular_polygon_marker_4fdb7b7ba0c083c5d996383b372d328f.bindPopup(popup_1ca02bfc1e9be4ddb1d686fac5674ae1)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_4400fd5a778ec40a6b53c1c6af835332 = new L.RegularPolygonMarker(
+                [43.26502809107382, -70.96787594057159],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#d9d9d9",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_a7d527136b96592763597af62cdb8784 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_58d490a13085efae7714f014fdd88b8f = $(`<div id="html_58d490a13085efae7714f014fdd88b8f" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>25</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Rochester WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Rochester</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>2.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.265028</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.967876</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_a7d527136b96592763597af62cdb8784.setContent(html_58d490a13085efae7714f014fdd88b8f);
+            
+        
+
+        regular_polygon_marker_4400fd5a778ec40a6b53c1c6af835332.bindPopup(popup_a7d527136b96592763597af62cdb8784)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_f3e64f7cd6ccf7378d6c3ab93a9443e1 = new L.RegularPolygonMarker(
+                [43.69666235525715, -70.35366924711361],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dadada",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_4a05be2966e0819dd1f390a7abcd23a1 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_b68ded4fb85530b1247c9fc12f25ac8d = $(`<div id="html_b68ded4fb85530b1247c9fc12f25ac8d" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>26</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Westbrook/Gorham Plant</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Portland</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.8</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.696662</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.353669</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_4a05be2966e0819dd1f390a7abcd23a1.setContent(html_b68ded4fb85530b1247c9fc12f25ac8d);
+            
+        
+
+        regular_polygon_marker_f3e64f7cd6ccf7378d6c3ab93a9443e1.bindPopup(popup_4a05be2966e0819dd1f390a7abcd23a1)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_1b50734c2973ecbb7bf43b3542ee55ea = new L.RegularPolygonMarker(
+                [44.20704476223529, -69.79424386358964],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dbdbdb",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_984982e75c02089052f700d254c35992 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_e59d5558602a33d6b8438ad1d7765e64 = $(`<div id="html_e59d5558602a33d6b8438ad1d7765e64" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>27</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Gardiner WPCF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Gardiner</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.6</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.207045</td>     </tr>     <tr>       <th>Longitude</th>       <td>-69.794244</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_984982e75c02089052f700d254c35992.setContent(html_e59d5558602a33d6b8438ad1d7765e64);
+            
+        
+
+        regular_polygon_marker_1b50734c2973ecbb7bf43b3542ee55ea.bindPopup(popup_984982e75c02089052f700d254c35992)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_a6933a8c01df93a81dada8e5e8870094 = new L.RegularPolygonMarker(
+                [44.302226987091494, -69.7795470596499],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dcdcdc",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_e2263f9fd9ca25db9c8760e392584aef = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_62e347e169ad268525b420a5375432f3 = $(`<div id="html_62e347e169ad268525b420a5375432f3" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>28</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Augusta Sewage TP</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Augusta</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.5</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.302227</td>     </tr>     <tr>       <th>Longitude</th>       <td>-69.779547</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_e2263f9fd9ca25db9c8760e392584aef.setContent(html_62e347e169ad268525b420a5375432f3);
+            
+        
+
+        regular_polygon_marker_a6933a8c01df93a81dada8e5e8870094.bindPopup(popup_e2263f9fd9ca25db9c8760e392584aef)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_cefa303a13298ccca6a38837aac438c4 = new L.RegularPolygonMarker(
+                [42.34100866047091, -71.6137522731172],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dcdcdc",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_f56fc3e42081e6d50cdaaae8522afc9e = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_200ed068633fb0a843823327f56260f2 = $(`<div id="html_200ed068633fb0a843823327f56260f2" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>29</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Marlborough Westerley</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Marlborough</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.5</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.341009</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.613752</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_f56fc3e42081e6d50cdaaae8522afc9e.setContent(html_200ed068633fb0a843823327f56260f2);
+            
+        
+
+        regular_polygon_marker_cefa303a13298ccca6a38837aac438c4.bindPopup(popup_f56fc3e42081e6d50cdaaae8522afc9e)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_19ccbb32df20a7f9b8221c31ff73aab4 = new L.RegularPolygonMarker(
+                [43.059912976685695, -71.35911413916135],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dcdcdc",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_d633427906ff77fbad4b254fe55aa3ff = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_d36998380580adf8aee758ccb8efe54a = $(`<div id="html_d36998380580adf8aee758ccb8efe54a" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>30</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Derry WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Derry</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.5</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.059913</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.359114</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_d633427906ff77fbad4b254fe55aa3ff.setContent(html_d36998380580adf8aee758ccb8efe54a);
+            
+        
+
+        regular_polygon_marker_19ccbb32df20a7f9b8221c31ff73aab4.bindPopup(popup_d633427906ff77fbad4b254fe55aa3ff)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_ad9363d41e13aedadc412e51654c7ed0 = new L.RegularPolygonMarker(
+                [43.26004305636717, -70.84392166358964],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dcdcdc",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_812ffad46849406541aa674640c1d636 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9d4a7eaced5e455b317d7f539d781c18 = $(`<div id="html_9d4a7eaced5e455b317d7f539d781c18" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>31</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Berwick WPCF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Berwick</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.4</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.260043</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.843922</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_812ffad46849406541aa674640c1d636.setContent(html_9d4a7eaced5e455b317d7f539d781c18);
+            
+        
+
+        regular_polygon_marker_ad9363d41e13aedadc412e51654c7ed0.bindPopup(popup_812ffad46849406541aa674640c1d636)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_5d7c548c96265d8e06d0e11d3c8a4dd0 = new L.RegularPolygonMarker(
+                [43.41286197458647, -71.65175684424841],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dcdcdc",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_096dc3f19404ae84ec1e980522001094 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_7dfb96715e3c9e7e913297357dcf2ee9 = $(`<div id="html_7dfb96715e3c9e7e913297357dcf2ee9" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>32</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Franklin WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Franklin</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.4</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.412862</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.651757</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_096dc3f19404ae84ec1e980522001094.setContent(html_7dfb96715e3c9e7e913297357dcf2ee9);
+            
+        
+
+        regular_polygon_marker_5d7c548c96265d8e06d0e11d3c8a4dd0.bindPopup(popup_096dc3f19404ae84ec1e980522001094)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_fdfa641f084e980d449d91d5370b88af = new L.RegularPolygonMarker(
+                [42.83192684405669, -70.91543855777702],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dcdcdc",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_883de766c62ff3efa5ccd8762f44dadd = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_6b97ae6192954d196e40971818c889e4 = $(`<div id="html_6b97ae6192954d196e40971818c889e4" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>33</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Newburyport WPCF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Newburyport</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.4</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.831927</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.915439</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_883de766c62ff3efa5ccd8762f44dadd.setContent(html_6b97ae6192954d196e40971818c889e4);
+            
+        
+
+        regular_polygon_marker_fdfa641f084e980d449d91d5370b88af.bindPopup(popup_883de766c62ff3efa5ccd8762f44dadd)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_11007a6d3f805f1947e419f4980f6751 = new L.RegularPolygonMarker(
+                [44.635370644298376, -71.22751358784011],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dddddd",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_0fe4811ce366757bcaafef424c36ed6b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_13e068757b18a7e1a9b0c614cc978437 = $(`<div id="html_13e068757b18a7e1a9b0c614cc978437" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>34</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Berlin WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Berlin</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.3</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.635371</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.227514</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_0fe4811ce366757bcaafef424c36ed6b.setContent(html_13e068757b18a7e1a9b0c614cc978437);
+            
+        
+
+        regular_polygon_marker_11007a6d3f805f1947e419f4980f6751.bindPopup(popup_0fe4811ce366757bcaafef424c36ed6b)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_11032fcb27058e4afc5dd124c5eceeb2 = new L.RegularPolygonMarker(
+                [43.36217760759893, -70.4692639619884],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dddddd",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_e456bd273981be52871b939df710fd69 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8625b490106df5b597d2bc0f284a72c5 = $(`<div id="html_8625b490106df5b597d2bc0f284a72c5" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>35</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Kennebunkport STP</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Kennebunkport</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.3</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.362178</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.469264</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_e456bd273981be52871b939df710fd69.setContent(html_8625b490106df5b597d2bc0f284a72c5);
+            
+        
+
+        regular_polygon_marker_11032fcb27058e4afc5dd124c5eceeb2.bindPopup(popup_e456bd273981be52871b939df710fd69)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_0f0cafa73ab1469454262965a39a14aa = new L.RegularPolygonMarker(
+                [43.36217760759893, -70.4692639619884],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dddddd",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_b7091fd698db7f8f5737e1175626ff85 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_e822f33e290c75323f133aba23b94882 = $(`<div id="html_e822f33e290c75323f133aba23b94882" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>36</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Kennebunkport WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Kennebunkport</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.3</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.362178</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.469264</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_b7091fd698db7f8f5737e1175626ff85.setContent(html_e822f33e290c75323f133aba23b94882);
+            
+        
+
+        regular_polygon_marker_0f0cafa73ab1469454262965a39a14aa.bindPopup(popup_b7091fd698db7f8f5737e1175626ff85)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_c604de64b8f7abfb532ae0a85c501601 = new L.RegularPolygonMarker(
+                [43.26567825544776, -70.58928963123894],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dddddd",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_c03ecfc4e299106be25269a1f28c2bf0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_364ddb565535170888b935697df38b47 = $(`<div id="html_364ddb565535170888b935697df38b47" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>37</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Ogunquit WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Ogunquit</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.3</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.265678</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.58929</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_c03ecfc4e299106be25269a1f28c2bf0.setContent(html_364ddb565535170888b935697df38b47);
+            
+        
+
+        regular_polygon_marker_c604de64b8f7abfb532ae0a85c501601.bindPopup(popup_c03ecfc4e299106be25269a1f28c2bf0)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_f40f76917eaa52f6e2ce7827eba3f700 = new L.RegularPolygonMarker(
+                [43.50260251372503, -70.39823976931258],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dddddd",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_226a707c48da7921bb37309ba2f961d4 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_158e3eb73892319383dcf745bf3ab5de = $(`<div id="html_158e3eb73892319383dcf745bf3ab5de" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>38</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Old Orchard Beach WPCF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Old Orchard Beach</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.3</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.502603</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.39824</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_226a707c48da7921bb37309ba2f961d4.setContent(html_158e3eb73892319383dcf745bf3ab5de);
+            
+        
+
+        regular_polygon_marker_f40f76917eaa52f6e2ce7827eba3f700.bindPopup(popup_226a707c48da7921bb37309ba2f961d4)
+        ;
+
+        
+    
+    
+            var marker_225c9a3dfcde7d91ca1ddecc7c82bebf = L.marker(
+                [43.413919577677476, -70.72494354660309],
+                {
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+            var icon_397b00cf72d8dde57ad600a7d1e4d047 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "triangle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_039217b8239e544da10cd2ed7869168a = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_f110571a9b12aa7757558224fcef34bb = $(`<div id="html_f110571a9b12aa7757558224fcef34bb" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>39</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Sanford WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>Sanford Site</td>     </tr>     <tr>       <th>City</th>       <td>Sanford</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.3</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.41392</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.724944</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_039217b8239e544da10cd2ed7869168a.setContent(html_f110571a9b12aa7757558224fcef34bb);
+            
+        
+
+        marker_225c9a3dfcde7d91ca1ddecc7c82bebf.bindPopup(popup_039217b8239e544da10cd2ed7869168a)
+        ;
+
+        
+    
+    
+                marker_225c9a3dfcde7d91ca1ddecc7c82bebf.setIcon(icon_397b00cf72d8dde57ad600a7d1e4d047);
+            
+    
+            var regular_polygon_marker_5f6f98845b3039b7f5a2ccaf469d104b = new L.RegularPolygonMarker(
+                [43.25416131665065, -70.84130939941514],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dedede",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_73fc5eb01dc3250e4f518640e65579a8 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ec15d711c12f272534307de6e22e010b = $(`<div id="html_ec15d711c12f272534307de6e22e010b" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>40</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Somersworth WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Somersworth</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.2</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.254161</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.841309</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_73fc5eb01dc3250e4f518640e65579a8.setContent(html_ec15d711c12f272534307de6e22e010b);
+            
+        
+
+        regular_polygon_marker_5f6f98845b3039b7f5a2ccaf469d104b.bindPopup(popup_73fc5eb01dc3250e4f518640e65579a8)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_ee40b4d22d1452cf4a0a3652d799695c = new L.RegularPolygonMarker(
+                [42.84071430407691, -70.92656322703948],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dedede",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_843ff1eba1ca7dfd4ad01d9fb9e88c4f = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_591c1ecc8fdfd921b778116512e8fcbe = $(`<div id="html_591c1ecc8fdfd921b778116512e8fcbe" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>41</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Amesbury Water Pollution Abatement Facility</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Amesbury</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.1</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.840714</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.926563</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_843ff1eba1ca7dfd4ad01d9fb9e88c4f.setContent(html_591c1ecc8fdfd921b778116512e8fcbe);
+            
+        
+
+        regular_polygon_marker_ee40b4d22d1452cf4a0a3652d799695c.bindPopup(popup_843ff1eba1ca7dfd4ad01d9fb9e88c4f)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_80bda415b8f771971c2987471985398e = new L.RegularPolygonMarker(
+                [43.586771126253666, -70.30758739000672],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e0e0e0",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_29611ef1de466a229d116bf2341edbed = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_2beb559785156ac10c757588dc43baaa = $(`<div id="html_2beb559785156ac10c757588dc43baaa" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>42</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Prouts Neck WPCF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Scarborough</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.9</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.586771</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.307587</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_29611ef1de466a229d116bf2341edbed.setContent(html_2beb559785156ac10c757588dc43baaa);
+            
+        
+
+        regular_polygon_marker_80bda415b8f771971c2987471985398e.bindPopup(popup_29611ef1de466a229d116bf2341edbed)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_46f67699622804729ca75bb34cfa266d = new L.RegularPolygonMarker(
+                [43.07146923662683, -71.46239651169797],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e1e1e1",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_a6aa31c551b89584432f44dc1b369afc = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_08bbe20c0937368fb45f71ba34b7f681 = $(`<div id="html_08bbe20c0937368fb45f71ba34b7f681" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>43</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Hooksett WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Hooksett</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.7</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.071469</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.462397</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_a6aa31c551b89584432f44dc1b369afc.setContent(html_08bbe20c0937368fb45f71ba34b7f681);
+            
+        
+
+        regular_polygon_marker_46f67699622804729ca75bb34cfa266d.bindPopup(popup_a6aa31c551b89584432f44dc1b369afc)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_fd1d7d89bc5bf37635b6d96dd075e781 = new L.RegularPolygonMarker(
+                [43.98060811146857, -71.11991599302827],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e1e1e1",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_0ad41ab5c95a5ea55e14aa08bfaf758e = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1c2e5c81dcf9407c223cd73f26832fbe = $(`<div id="html_1c2e5c81dcf9407c223cd73f26832fbe" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>44</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Conway Village WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Conway</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.7</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.980608</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.119916</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_0ad41ab5c95a5ea55e14aa08bfaf758e.setContent(html_1c2e5c81dcf9407c223cd73f26832fbe);
+            
+        
+
+        regular_polygon_marker_fd1d7d89bc5bf37635b6d96dd075e781.bindPopup(popup_0ad41ab5c95a5ea55e14aa08bfaf758e)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_255c82fa0681ccb41fd8a6733a880169 = new L.RegularPolygonMarker(
+                [43.083582461668335, -70.7959144865797],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e2e2e2",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_bc16a402ef0270456b50bab38cbd28e7 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_0624df1e531876b1b8c7d3e0b851c0eb = $(`<div id="html_0624df1e531876b1b8c7d3e0b851c0eb" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>45</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Pease Development WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Portsmouth</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.5</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.083582</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.795914</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_bc16a402ef0270456b50bab38cbd28e7.setContent(html_0624df1e531876b1b8c7d3e0b851c0eb);
+            
+        
+
+        regular_polygon_marker_255c82fa0681ccb41fd8a6733a880169.bindPopup(popup_bc16a402ef0270456b50bab38cbd28e7)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_9d581b8f202b89e2b3b0e7aa4edf4472 = new L.RegularPolygonMarker(
+                [42.84656456144511, -70.86330336937147],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e2e2e2",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_373ae8bc0e36d999d422fac5eff1b0e3 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8612387a1a21276824e0161d5ac0d73f = $(`<div id="html_8612387a1a21276824e0161d5ac0d73f" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>46</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Salibury Dept of Public Works</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Salisbury</td>     </tr>     <tr>       <th>State</th>       <td>MA</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.5</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.846565</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.863303</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_373ae8bc0e36d999d422fac5eff1b0e3.setContent(html_8612387a1a21276824e0161d5ac0d73f);
+            
+        
+
+        regular_polygon_marker_9d581b8f202b89e2b3b0e7aa4edf4472.bindPopup(popup_373ae8bc0e36d999d422fac5eff1b0e3)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_8457ec5f8a29e44170949e365a433b5f = new L.RegularPolygonMarker(
+                [43.99725722354483, -71.82178230426429],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e4e4e4",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_f899c5dd8a9f4c425f8d34e97c445059 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_a10593187909c4b569b8ee4758422412 = $(`<div id="html_a10593187909c4b569b8ee4758422412" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>47</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Bristol WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Bristol</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.2</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.997257</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.821782</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_f899c5dd8a9f4c425f8d34e97c445059.setContent(html_a10593187909c4b569b8ee4758422412);
+            
+        
+
+        regular_polygon_marker_8457ec5f8a29e44170949e365a433b5f.bindPopup(popup_f899c5dd8a9f4c425f8d34e97c445059)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_a4c837528108e29dbbdd7fd83ef360c2 = new L.RegularPolygonMarker(
+                [43.66530952959205, -70.28516015675936],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e5e5e5",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_423b7afc5aaf81b9d18ea03fdddc88b7 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8372cb4b2f0bfe7ae152d84833afa1fc = $(`<div id="html_8372cb4b2f0bfe7ae152d84833afa1fc" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>48</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>S Cape Elizabeth WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Cape Elizabeth</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.1</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.66531</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.28516</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_423b7afc5aaf81b9d18ea03fdddc88b7.setContent(html_8372cb4b2f0bfe7ae152d84833afa1fc);
+            
+        
+
+        regular_polygon_marker_a4c837528108e29dbbdd7fd83ef360c2.bindPopup(popup_423b7afc5aaf81b9d18ea03fdddc88b7)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_d45336e0260170ff327801d0e5646507 = new L.RegularPolygonMarker(
+                [43.22918949170961, -70.80875308632174],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e5e5e5",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_e9cf170fd86cc131514d1d3fd15bd6e8 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_77234f59ff6c9adfa9724698e30da455 = $(`<div id="html_77234f59ff6c9adfa9724698e30da455" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>49</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>S Berwick Sewage Plant</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>South Berwick</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.1</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.229189</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.808753</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_e9cf170fd86cc131514d1d3fd15bd6e8.setContent(html_77234f59ff6c9adfa9724698e30da455);
+            
+        
+
+        regular_polygon_marker_d45336e0260170ff327801d0e5646507.bindPopup(popup_e9cf170fd86cc131514d1d3fd15bd6e8)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_37ad3223d5409da9ba349e4209739be4 = new L.RegularPolygonMarker(
+                [43.300949876946675, -70.73501634430492],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e5e5e5",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_25133a4270b72672c18b08d78d8056e9 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_dcac5f8bc5990d0443927970aa483ac4 = $(`<div id="html_dcac5f8bc5990d0443927970aa483ac4" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>50</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>N Berwick WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>North Berwick</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.08</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.30095</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.735016</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_25133a4270b72672c18b08d78d8056e9.setContent(html_dcac5f8bc5990d0443927970aa483ac4);
+            
+        
+
+        regular_polygon_marker_37ad3223d5409da9ba349e4209739be4.bindPopup(popup_25133a4270b72672c18b08d78d8056e9)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_c3aeb4681c98ab542801b6043214e44e = new L.RegularPolygonMarker(
+                [43.23756124402018, -70.81559913625084],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e5e5e5",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_bb6bf5da880269c7684aebee4d65d3a3 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_9d9eaf660ebb3be0a3660447e15e5d06 = $(`<div id="html_9d9eaf660ebb3be0a3660447e15e5d06" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>51</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Rollinsford WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Rollinsford</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.06</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.237561</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.815599</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_bb6bf5da880269c7684aebee4d65d3a3.setContent(html_9d9eaf660ebb3be0a3660447e15e5d06);
+            
+        
+
+        regular_polygon_marker_c3aeb4681c98ab542801b6043214e44e.bindPopup(popup_bb6bf5da880269c7684aebee4d65d3a3)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_7fe076e704636d5cc124e750746118cf = new L.RegularPolygonMarker(
+                [43.6901820732823, -70.76298508287759],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e5e5e5",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_a3d793d8bc1a38d7547ceebfe41c2031 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_dc30107f523d4da3300a20512f6ec04c = $(`<div id="html_dc30107f523d4da3300a20512f6ec04c" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>52</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Limerick WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Limerick</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.04</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.690182</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.762985</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_a3d793d8bc1a38d7547ceebfe41c2031.setContent(html_dc30107f523d4da3300a20512f6ec04c);
+            
+        
+
+        regular_polygon_marker_7fe076e704636d5cc124e750746118cf.bindPopup(popup_a3d793d8bc1a38d7547ceebfe41c2031)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_215b10a0fdd9798fea0309802f16d024 = new L.RegularPolygonMarker(
+                [43.65659321177919, -70.19770660619223],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#e6e6e6",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_69ece056ffade41aefd282c98d1bee32 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_af934f4be1a9e4b471a79fbb0e4ece6f = $(`<div id="html_af934f4be1a9e4b471a79fbb0e4ece6f" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>53</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Peaks Island Plant</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Portland</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>0.02</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.656593</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.197707</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_69ece056ffade41aefd282c98d1bee32.setContent(html_af934f4be1a9e4b471a79fbb0e4ece6f);
+            
+        
+
+        regular_polygon_marker_215b10a0fdd9798fea0309802f16d024.bindPopup(popup_69ece056ffade41aefd282c98d1bee32)
+        ;
+
+        
+    
+    
+            var circle_marker_cef580fb86b8a65fb03fe6492598427f = L.circleMarker(
+                [44.92859069450439, -74.07681403985036],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_caa492747234e91bfd404fa5803c92ae = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ce18a6f37aef8e94b21993455bad2f2b = $(`<div id="html_ce18a6f37aef8e94b21993455bad2f2b" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>54</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Grasslands Compost</td>     </tr>     <tr>       <th>Facility Type</th>       <td>Disposal Outlet</td>     </tr>     <tr>       <th>City</th>       <td>Chateaugay</td>     </tr>     <tr>       <th>State</th>       <td>NY</td>     </tr>     <tr>       <th>Owner</th>       <td>Casella</td>     </tr>     <tr>       <th>DTPD</th>       <td>114.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.928591</td>     </tr>     <tr>       <th>Longitude</th>       <td>-74.076814</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_caa492747234e91bfd404fa5803c92ae.setContent(html_ce18a6f37aef8e94b21993455bad2f2b);
+            
+        
+
+        circle_marker_cef580fb86b8a65fb03fe6492598427f.bindPopup(popup_caa492747234e91bfd404fa5803c92ae)
+        ;
+
+        
+    
+    
+            var circle_marker_4e5023f976b46dfdf4837905bdca67a4 = L.circleMarker(
+                [44.99683801910851, -68.70439827976038],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_1b56b43308faa15782ebad9c94009a22 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_fef306fb8e65d4cbfd1682ac2bb31727 = $(`<div id="html_fef306fb8e65d4cbfd1682ac2bb31727" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>55</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Juniper Ridge Landfill</td>     </tr>     <tr>       <th>Facility Type</th>       <td>Disposal Outlet</td>     </tr>     <tr>       <th>City</th>       <td>Old Town</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>Casella</td>     </tr>     <tr>       <th>DTPD</th>       <td>48.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.996838</td>     </tr>     <tr>       <th>Longitude</th>       <td>-68.704398</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_1b56b43308faa15782ebad9c94009a22.setContent(html_fef306fb8e65d4cbfd1682ac2bb31727);
+            
+        
+
+        circle_marker_4e5023f976b46dfdf4837905bdca67a4.bindPopup(popup_1b56b43308faa15782ebad9c94009a22)
+        ;
+
+        
+    
+    
+            var circle_marker_918721eae08505f3e9b0f4544a607a38 = L.circleMarker(
+                [44.905784490115764, -72.22459222393859],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_6be14a854ad734386bd98aa2ebdd13cf = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_07b608d1ded1a3cecd24ab71a08b96fd = $(`<div id="html_07b608d1ded1a3cecd24ab71a08b96fd" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>56</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Waste USA Landfill</td>     </tr>     <tr>       <th>Facility Type</th>       <td>Disposal Outlet</td>     </tr>     <tr>       <th>City</th>       <td>Coventry</td>     </tr>     <tr>       <th>State</th>       <td>VT</td>     </tr>     <tr>       <th>Owner</th>       <td>Casella</td>     </tr>     <tr>       <th>DTPD</th>       <td>27.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.905784</td>     </tr>     <tr>       <th>Longitude</th>       <td>-72.224592</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_6be14a854ad734386bd98aa2ebdd13cf.setContent(html_07b608d1ded1a3cecd24ab71a08b96fd);
+            
+        
+
+        circle_marker_918721eae08505f3e9b0f4544a607a38.bindPopup(popup_6be14a854ad734386bd98aa2ebdd13cf)
+        ;
+
+        
+    
+    
+            var circle_marker_bbd06397c3374b9b48961ea69db502eb = L.circleMarker(
+                [44.25902680930167, -71.63198838085364],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_f535829beb7dcee354502daf06dac178 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_97371c20272f5ceea126f9ae54b10665 = $(`<div id="html_97371c20272f5ceea126f9ae54b10665" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>57</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>NCES Landfill</td>     </tr>     <tr>       <th>Facility Type</th>       <td>Disposal Outlet</td>     </tr>     <tr>       <th>City</th>       <td>Bethlehem</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>Casella</td>     </tr>     <tr>       <th>DTPD</th>       <td>12.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.259027</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.631988</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_f535829beb7dcee354502daf06dac178.setContent(html_97371c20272f5ceea126f9ae54b10665);
+            
+        
+
+        circle_marker_bbd06397c3374b9b48961ea69db502eb.bindPopup(popup_f535829beb7dcee354502daf06dac178)
+        ;
+
+        
+    
+    
+            var marker_c83a8d66b26c18f8ef5fea7fb0ff8a30 = L.marker(
+                [44.71885681720146, -69.85364914602133],
+                {
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+            var icon_c5e613c4751c0693d83b9644c4ff0b08 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "triangle",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5d3a7b55db79684a38c569f4d74d1e91 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_c466b0243be4fd06fc98f384a14c9a93 = $(`<div id="html_c466b0243be4fd06fc98f384a14c9a93" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>58</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Crossroads Landfill</td>     </tr>     <tr>       <th>Facility Type</th>       <td>Crossroads</td>     </tr>     <tr>       <th>City</th>       <td>Norridgewick</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>WM</td>     </tr>     <tr>       <th>DTPD</th>       <td>42.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.718857</td>     </tr>     <tr>       <th>Longitude</th>       <td>-69.853649</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_5d3a7b55db79684a38c569f4d74d1e91.setContent(html_c466b0243be4fd06fc98f384a14c9a93);
+            
+        
+
+        marker_c83a8d66b26c18f8ef5fea7fb0ff8a30.bindPopup(popup_5d3a7b55db79684a38c569f4d74d1e91)
+        ;
+
+        
+    
+    
+                marker_c83a8d66b26c18f8ef5fea7fb0ff8a30.setIcon(icon_c5e613c4751c0693d83b9644c4ff0b08);
+            
+    
+            var circle_marker_d443431065b3dac32b591d110db8374a = L.circleMarker(
+                [43.62924348083892, -71.6491681797604],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_6a899e258beff128b46d52c82fcde070 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_db142a11dcd48921f1f476b18b83b153 = $(`<div id="html_db142a11dcd48921f1f476b18b83b153" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>59</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>RMI Compost</td>     </tr>     <tr>       <th>Facility Type</th>       <td>Disposal Outlet</td>     </tr>     <tr>       <th>City</th>       <td>New Hampton</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>RMI</td>     </tr>     <tr>       <th>DTPD</th>       <td>20.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.629243</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.649168</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_6a899e258beff128b46d52c82fcde070.setContent(html_db142a11dcd48921f1f476b18b83b153);
+            
+        
+
+        circle_marker_d443431065b3dac32b591d110db8374a.bindPopup(popup_6a899e258beff128b46d52c82fcde070)
+        ;
+
+        
+    
+    
+            var circle_marker_baee93a5f74151203c5a4e3b32eb0dcd = L.circleMarker(
+                [43.24927248976624, -70.97108255801214],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_c4d75dc56069e1f5c17793a7a977dac9 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_03054dc0375208ed122e57e3d8080d2b = $(`<div id="html_03054dc0375208ed122e57e3d8080d2b" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>60</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Turnkey Landfill</td>     </tr>     <tr>       <th>Facility Type</th>       <td>Disposal Outlet</td>     </tr>     <tr>       <th>City</th>       <td>Rochester</td>     </tr>     <tr>       <th>State</th>       <td>NH</td>     </tr>     <tr>       <th>Owner</th>       <td>WM</td>     </tr>     <tr>       <th>DTPD</th>       <td>13.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.249272</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.971083</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_c4d75dc56069e1f5c17793a7a977dac9.setContent(html_03054dc0375208ed122e57e3d8080d2b);
+            
+        
+
+        circle_marker_baee93a5f74151203c5a4e3b32eb0dcd.bindPopup(popup_c4d75dc56069e1f5c17793a7a977dac9)
+        ;
+
+        
+    
+    
+            var circle_marker_45dd3e522a318d29dcadadb53157e5b8 = L.circleMarker(
+                [42.000069542336604, -71.49471786441781],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_7db8eac88909ae69b7f99dcee2a40224 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_e6d8d447324f1ac2952ee1311731e99a = $(`<div id="html_e6d8d447324f1ac2952ee1311731e99a" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>61</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Woonsocket Incinerator</td>     </tr>     <tr>       <th>Facility Type</th>       <td>Disposal Outlet</td>     </tr>     <tr>       <th>City</th>       <td>Woonsocket</td>     </tr>     <tr>       <th>State</th>       <td>RI</td>     </tr>     <tr>       <th>Owner</th>       <td>Synagro</td>     </tr>     <tr>       <th>DTPD</th>       <td>108.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>42.00007</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.494718</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_7db8eac88909ae69b7f99dcee2a40224.setContent(html_e6d8d447324f1ac2952ee1311731e99a);
+            
+        
+
+        circle_marker_45dd3e522a318d29dcadadb53157e5b8.bindPopup(popup_7db8eac88909ae69b7f99dcee2a40224)
+        ;
+
+        
+    
+    
+            var circle_marker_a8eefcb2d8186d4dc72f7f610feee9ba = L.circleMarker(
+                [41.75319101040934, -71.44310187984561],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_de59077033a6a146270d93a953b73637 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_bcfbb3c95cc64772b5dbe790557309e9 = $(`<div id="html_bcfbb3c95cc64772b5dbe790557309e9" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>62</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>Veolia Incineration</td>     </tr>     <tr>       <th>Facility Type</th>       <td>Disposal Outlet</td>     </tr>     <tr>       <th>City</th>       <td>Cranston</td>     </tr>     <tr>       <th>State</th>       <td>RI</td>     </tr>     <tr>       <th>Owner</th>       <td>Veolia</td>     </tr>     <tr>       <th>DTPD</th>       <td>30.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>41.753191</td>     </tr>     <tr>       <th>Longitude</th>       <td>-71.443102</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_de59077033a6a146270d93a953b73637.setContent(html_bcfbb3c95cc64772b5dbe790557309e9);
+            
+        
+
+        circle_marker_a8eefcb2d8186d4dc72f7f610feee9ba.bindPopup(popup_de59077033a6a146270d93a953b73637)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_e3a8cf6f21a50ea324c1f9f8a5df45a9 = new L.RegularPolygonMarker(
+                [44.77973204214782, -68.78332624238985],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#b8b8b8",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_1baab25365d59408b7ad65598ec90174 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_c30c642ebf6ab042ccdcd4a9d781b3e8 = $(`<div id="html_c30c642ebf6ab042ccdcd4a9d781b3e8" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>63</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>BANGOR POLL ABATE FAC</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Bangor</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>7.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.779732</td>     </tr>     <tr>       <th>Longitude</th>       <td>-68.783326</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_1baab25365d59408b7ad65598ec90174.setContent(html_c30c642ebf6ab042ccdcd4a9d781b3e8);
+            
+        
+
+        regular_polygon_marker_e3a8cf6f21a50ea324c1f9f8a5df45a9.bindPopup(popup_1baab25365d59408b7ad65598ec90174)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_2395df30d82e4c1cf507f054060a6509 = new L.RegularPolygonMarker(
+                [43.91693926928377, -69.94834698949306],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#c6c6c6",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_e22da889730a7074e185e1b411de9ffa = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_d9ee3aaeceeeedacbf4f83919f6439c1 = $(`<div id="html_d9ee3aaeceeeedacbf4f83919f6439c1" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>64</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>BRUNSWICK STP</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Brunswick</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>4.9</td>     </tr>     <tr>       <th>Latitude</th>       <td>43.916939</td>     </tr>     <tr>       <th>Longitude</th>       <td>-69.948347</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_e22da889730a7074e185e1b411de9ffa.setContent(html_d9ee3aaeceeeedacbf4f83919f6439c1);
+            
+        
+
+        regular_polygon_marker_2395df30d82e4c1cf507f054060a6509.bindPopup(popup_e22da889730a7074e185e1b411de9ffa)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_8c334dc671456e2f627234d33f6a1e42 = new L.RegularPolygonMarker(
+                [44.92675914969275, -68.64240010192123],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#d9d9d9",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_329578449dffa91cee7551847fcbb323 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_7592170cda9c5e5d25a1038028a8e862 = $(`<div id="html_7592170cda9c5e5d25a1038028a8e862" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>65</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>OLD TOWN WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Old Town</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>2.0</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.926759</td>     </tr>     <tr>       <th>Longitude</th>       <td>-68.6424</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_329578449dffa91cee7551847fcbb323.setContent(html_7592170cda9c5e5d25a1038028a8e862);
+            
+        
+
+        regular_polygon_marker_8c334dc671456e2f627234d33f6a1e42.bindPopup(popup_329578449dffa91cee7551847fcbb323)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_b5c9edee4cc5afd7cd022fa789c896bc = new L.RegularPolygonMarker(
+                [44.54019415383973, -70.51998149822388],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#d5d5d5",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_0eed4f0c86c1d89fad744f8287d1775b = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_a0791ceb58c308abbb0deba40ee5a2a1 = $(`<div id="html_a0791ceb58c308abbb0deba40ee5a2a1" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>66</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>RUMFORD MEXICO S F</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Mexico</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>2.5</td>     </tr>     <tr>       <th>Latitude</th>       <td>44.540194</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.519981</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_0eed4f0c86c1d89fad744f8287d1775b.setContent(html_a0791ceb58c308abbb0deba40ee5a2a1);
+            
+        
+
+        regular_polygon_marker_b5c9edee4cc5afd7cd022fa789c896bc.bindPopup(popup_0eed4f0c86c1d89fad744f8287d1775b)
+        ;
+
+        
+    
+    
+            var regular_polygon_marker_2cc92e2607cfcf2a14b05665a74582a1 = new L.RegularPolygonMarker(
+                [41.60675966601702, -70.62285032334968],
+                {
+  "stroke": true,
+  "color": "black",
+  "weight": 0.5,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#dcdcdc",
+  "fillOpacity": 0.9,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 7,
+  "numberOfSides": 4,
+  "rotation": 45,
+}
+            ).addTo(feature_group_dc0831b526ac56d7bfdf9931dc6ee927);
+        
+    
+        var popup_d952c3db1306443b2adc31486ca4475e = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_98b37ed853df52fcbae90880dc066fc5 = $(`<div id="html_98b37ed853df52fcbae90880dc066fc5" style="width: 100.0%; height: 100.0%;"><table border="1" class="dataframe">   <thead>     <tr style="text-align: right;">       <th></th>       <th>67</th>     </tr>   </thead>   <tbody>     <tr>       <th>Name</th>       <td>FALMOUTH WWTF</td>     </tr>     <tr>       <th>Facility Type</th>       <td>WWTP</td>     </tr>     <tr>       <th>City</th>       <td>Falmouth</td>     </tr>     <tr>       <th>State</th>       <td>ME</td>     </tr>     <tr>       <th>Owner</th>       <td>NaN</td>     </tr>     <tr>       <th>DTPD</th>       <td>1.5</td>     </tr>     <tr>       <th>Latitude</th>       <td>41.60676</td>     </tr>     <tr>       <th>Longitude</th>       <td>-70.62285</td>     </tr>   </tbody> </table></div>`)[0];
+                popup_d952c3db1306443b2adc31486ca4475e.setContent(html_98b37ed853df52fcbae90880dc066fc5);
+            
+        
+
+        regular_polygon_marker_2cc92e2607cfcf2a14b05665a74582a1.bindPopup(popup_d952c3db1306443b2adc31486ca4475e)
+        ;
+
+        
+    
+    
+            feature_group_dc0831b526ac56d7bfdf9931dc6ee927.addTo(map_6cadd35ae9a8cd69298472f5fdd18c76);
+        
+    
+            var feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_6a8a1ffd78228a153e441542f77c5462 = L.marker(
+                [43.02942360300953, -71.2049544770408],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_90a58ec6800c92cc6e7f68676513e6bb = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eLowell Regional Wastewater Utility\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_6a8a1ffd78228a153e441542f77c5462.setIcon(div_icon_90a58ec6800c92cc6e7f68676513e6bb);
+            
+    
+            var marker_6b16a334df84352e08ea105ad62996df = L.marker(
+                [42.71578063846908, -71.12869618664853],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_9719f76b5ff7528539c32a7ada4cef65 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eGreater Lawrence Sanitary District\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_6b16a334df84352e08ea105ad62996df.setIcon(div_icon_9719f76b5ff7528539c32a7ada4cef65);
+            
+    
+            var marker_6c508fb720a4874aa91b2576bf3f2a71 = L.marker(
+                [42.94465794125136, -71.45804571542594],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_f1d073ef09244050f626f8db8720c246 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eManchester WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_6c508fb720a4874aa91b2576bf3f2a71.setIcon(div_icon_f1d073ef09244050f626f8db8720c246);
+            
+    
+            var marker_5f9da57b9c4235d0d7583f91a588ee79 = L.marker(
+                [42.528117931576304, -70.87706418478247],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_2ecbfd9befd34ba9a6bdadf5b013b06e = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eSouth Essex Sewerage District.\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_5f9da57b9c4235d0d7583f91a588ee79.setIcon(div_icon_2ecbfd9befd34ba9a6bdadf5b013b06e);
+            
+    
+            var marker_20fadc4cf9ef87e5c74a023cf825578e = L.marker(
+                [42.473533864166356, -70.97525960196073],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_7daaa9aec00ff20c45648dfb642441cb = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eLynn Water and Sewer Commission\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_20fadc4cf9ef87e5c74a023cf825578e.setIcon(div_icon_7daaa9aec00ff20c45648dfb642441cb);
+            
+    
+            var marker_2348919286b2d0080fbfe51187197361 = L.marker(
+                [44.076928939248276, -70.20501810905387],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_0d5a6966f7d19e89ac2210a025b5b778 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eLewiston Auburn WWTP\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_2348919286b2d0080fbfe51187197361.setIcon(div_icon_0d5a6966f7d19e89ac2210a025b5b778);
+            
+    
+            var marker_b6fe811cb28e6e274c3b39b2ecafb965 = L.marker(
+                [43.073243193408736, -70.74093239823542],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_ac350e570c2bcbc88df25ae83ba22da8 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003ePortsmouth WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b6fe811cb28e6e274c3b39b2ecafb965.setIcon(div_icon_ac350e570c2bcbc88df25ae83ba22da8);
+            
+    
+            var marker_a1f26d79c87e1210cc03675d49402bcb = L.marker(
+                [43.12711930659826, -71.46075785962192],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_fd15fd0897f9ac1b7875e9a902c71a86 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eAllenstown Regional WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_a1f26d79c87e1210cc03675d49402bcb.setIcon(div_icon_fd15fd0897f9ac1b7875e9a902c71a86);
+            
+    
+            var marker_5cce82de03e0174510bdc263a8016357 = L.marker(
+                [42.81387185224372, -71.47659573242865],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_0d1a79d63f8ace3b273eda6fc0e27263 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eMerrimack WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_5cce82de03e0174510bdc263a8016357.setIcon(div_icon_0d1a79d63f8ace3b273eda6fc0e27263);
+            
+    
+            var marker_1e3df6af55c03ea2e0d5d8616a30c39c = L.marker(
+                [42.76281789276995, -71.06200488521738],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_11a241f7b7c6e09a9073a95b8409806a = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eHaverhill Sewer Collection System\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_1e3df6af55c03ea2e0d5d8616a30c39c.setIcon(div_icon_11a241f7b7c6e09a9073a95b8409806a);
+            
+    
+            var marker_8ed096e6a34fcfe48ddebc621fc65f57 = L.marker(
+                [43.673612080821805, -70.25366177121299],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_34ac3238fb1a3b1a0b1160933770dc33 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003ePortland East End WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_8ed096e6a34fcfe48ddebc621fc65f57.setIcon(div_icon_34ac3238fb1a3b1a0b1160933770dc33);
+            
+    
+            var marker_6d85de4340af6e4cff267783d6253aea = L.marker(
+                [43.49386926111819, -70.45639395425339],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_4ca6b6aabfdcc4e145793043316f33cb = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eBiddeford WWTP \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_6d85de4340af6e4cff267783d6253aea.setIcon(div_icon_4ca6b6aabfdcc4e145793043316f33cb);
+            
+    
+            var marker_a63fc388f0ca9d8fd08443b87e2ac8b9 = L.marker(
+                [44.527512511265584, -69.6540874135777],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_28e4a2a2e6c1cd40819f697e38bc3ac1 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eKennebec WWTP\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_a63fc388f0ca9d8fd08443b87e2ac8b9.setIcon(div_icon_28e4a2a2e6c1cd40819f697e38bc3ac1);
+            
+    
+            var marker_d0514239e20f4646cdb61db725261a52 = L.marker(
+                [43.13674875284013, -70.9035623289253],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_a7af72bb268a275396826fde430ba976 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eDurham WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d0514239e20f4646cdb61db725261a52.setIcon(div_icon_a7af72bb268a275396826fde430ba976);
+            
+    
+            var marker_97853d27b7f8940da0badb576579e35f = L.marker(
+                [42.74768059586333, -71.44406888658722],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_8f539864432e3a0de178b41e0b459815 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eNashua WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_97853d27b7f8940da0badb576579e35f.setIcon(div_icon_8f539864432e3a0de178b41e0b459815);
+            
+    
+            var marker_7495988aa80a65943c47375b7b26e946 = L.marker(
+                [42.60201058286258, -71.28479376948316],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_3eb8da4162b42b1dca4a01956b1ca877 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eTown of Billerica Wastewater Department.\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_7495988aa80a65943c47375b7b26e946.setIcon(div_icon_3eb8da4162b42b1dca4a01956b1ca877);
+            
+    
+            var marker_417baf2cef18b2d4f447cd3a803f24c0 = L.marker(
+                [43.49610280033846, -70.44201317725903],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_5ea54097cdb153cedd170695d3903973 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eCity of Saco Water Resource Recovery Division\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_417baf2cef18b2d4f447cd3a803f24c0.setIcon(div_icon_5ea54097cdb153cedd170695d3903973);
+            
+    
+            var marker_8e927c945bde1d41f88a316651208ed9 = L.marker(
+                [43.1817056601992, -71.52150604244913],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_d4be8dd632790286428b4fd692030e8a = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eConcord Hall Street WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_8e927c945bde1d41f88a316651208ed9.setIcon(div_icon_d4be8dd632790286428b4fd692030e8a);
+            
+    
+            var marker_2554ba5da76f8238fa14c7d92458e1cf = L.marker(
+                [43.767895491147335, -71.68578602709398],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_9e544f7cb1f94c6ed1d7fc7af995db08 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003ePlymouth Village Water \u0026 Sewer\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_2554ba5da76f8238fa14c7d92458e1cf.setIcon(div_icon_9e544f7cb1f94c6ed1d7fc7af995db08);
+            
+    
+            var marker_d9ee615fa98627bf0bb0f6b2180d069a = L.marker(
+                [42.354583327586944, -71.49354970989737],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_2a6e76fc77ca2de2c650dd13303f3f1c = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eMarlborough Easterley\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d9ee615fa98627bf0bb0f6b2180d069a.setIcon(div_icon_2a6e76fc77ca2de2c650dd13303f3f1c);
+            
+    
+            var marker_42b97646972829abb1e4216feb00e88b = L.marker(
+                [43.325089041554556, -70.58397981509175],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_6e382e2cdcd2110ff6022c070fe7324b = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eWells WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_42b97646972829abb1e4216feb00e88b.setIcon(div_icon_6e382e2cdcd2110ff6022c070fe7324b);
+            
+    
+            var marker_80e2416464a47d7dc2d654830dbc8787 = L.marker(
+                [43.52808642206984, -70.92488536994797],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_11bf78b74d91398fedbdab1dced3c8e0 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eDover WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_80e2416464a47d7dc2d654830dbc8787.setIcon(div_icon_11bf78b74d91398fedbdab1dced3c8e0);
+            
+    
+            var marker_778284d8b58beb214b7a099e1de847b5 = L.marker(
+                [43.638019476961254, -70.25736331171161],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_6ad380266fbdedd82bbfce9e5f2236e7 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eSouth Portland Water Resources \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_778284d8b58beb214b7a099e1de847b5.setIcon(div_icon_6ad380266fbdedd82bbfce9e5f2236e7);
+            
+    
+            var marker_03185478a2f4a1fef1d2dd0c9c410ab3 = L.marker(
+                [44.02538352256948, -71.11986787266117],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_a8e7d3f42acd40e57321b224a7b0e754 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eNorth Conway WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_03185478a2f4a1fef1d2dd0c9c410ab3.setIcon(div_icon_a8e7d3f42acd40e57321b224a7b0e754);
+            
+    
+            var marker_0df6cf46896db421c927d19afebde263 = L.marker(
+                [42.72101219605305, -70.64522425028522],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_a4dee8dcfe580f871e00b98919e4c9eb = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eGloucester City Engineer s Office\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_0df6cf46896db421c927d19afebde263.setIcon(div_icon_a4dee8dcfe580f871e00b98919e4c9eb);
+            
+    
+            var marker_b3519b642ca88f1f3fef63163ebaf0e4 = L.marker(
+                [43.26502809107382, -70.96787594057159],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_b00a293912de712d932f1c01b6ae27cf = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eRochester WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b3519b642ca88f1f3fef63163ebaf0e4.setIcon(div_icon_b00a293912de712d932f1c01b6ae27cf);
+            
+    
+            var marker_f2cd58f19b6fd96c42f9ac79d0a80440 = L.marker(
+                [43.69666235525715, -70.35366924711361],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_c7d8aae79f9fb2ebd203536450bc7f7e = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eWestbrook/Gorham Plant\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_f2cd58f19b6fd96c42f9ac79d0a80440.setIcon(div_icon_c7d8aae79f9fb2ebd203536450bc7f7e);
+            
+    
+            var marker_de174bb33170823bf3d71fabbde4d475 = L.marker(
+                [44.20704476223529, -69.79424386358964],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_560c294bae2470d3e320475da349aefc = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eGardiner WPCF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_de174bb33170823bf3d71fabbde4d475.setIcon(div_icon_560c294bae2470d3e320475da349aefc);
+            
+    
+            var marker_6e31285f4772c8e8948908841c2255f5 = L.marker(
+                [44.302226987091494, -69.7795470596499],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_228e289380ff65bc7d9a9fa8a7bda122 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eAugusta Sewage TP\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_6e31285f4772c8e8948908841c2255f5.setIcon(div_icon_228e289380ff65bc7d9a9fa8a7bda122);
+            
+    
+            var marker_b728bbee611ec3859353913fcd7b596b = L.marker(
+                [42.34100866047091, -71.6137522731172],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_0e402ef758efc2c5be2d99bd14e095c0 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eMarlborough Westerley\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b728bbee611ec3859353913fcd7b596b.setIcon(div_icon_0e402ef758efc2c5be2d99bd14e095c0);
+            
+    
+            var marker_9c910f5fc22add39411e265bf5cfd992 = L.marker(
+                [43.059912976685695, -71.35911413916135],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_e1c4e06af478e9ac9190d250cf37ed3b = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eDerry WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_9c910f5fc22add39411e265bf5cfd992.setIcon(div_icon_e1c4e06af478e9ac9190d250cf37ed3b);
+            
+    
+            var marker_1278f9eae55e8c628b80af0f24942912 = L.marker(
+                [43.26004305636717, -70.84392166358964],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_3e89826a9bab3c436227179afdc95651 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eBerwick WPCF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_1278f9eae55e8c628b80af0f24942912.setIcon(div_icon_3e89826a9bab3c436227179afdc95651);
+            
+    
+            var marker_7b4c72f59040d43dc58ba8bbd62ca56d = L.marker(
+                [43.41286197458647, -71.65175684424841],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_fa6b546e404bc0eeb3d83dc377df9c96 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eFranklin WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_7b4c72f59040d43dc58ba8bbd62ca56d.setIcon(div_icon_fa6b546e404bc0eeb3d83dc377df9c96);
+            
+    
+            var marker_4b3ad25d5d24793c67e0be01513e730e = L.marker(
+                [42.83192684405669, -70.91543855777702],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_09a5b42dd40007455d18c2fd7dfbce31 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eNewburyport WPCF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_4b3ad25d5d24793c67e0be01513e730e.setIcon(div_icon_09a5b42dd40007455d18c2fd7dfbce31);
+            
+    
+            var marker_14e939e35c6f9326c82566b78e1b1a50 = L.marker(
+                [44.635370644298376, -71.22751358784011],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_b04349259a1544abe34b25f212402cf0 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eBerlin WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_14e939e35c6f9326c82566b78e1b1a50.setIcon(div_icon_b04349259a1544abe34b25f212402cf0);
+            
+    
+            var marker_2322d6e45e38b7f1e8a7b375787f62fc = L.marker(
+                [43.36217760759893, -70.4692639619884],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_7766c6ed9461f045de6751d4bb2bca8e = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eKennebunkport STP\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_2322d6e45e38b7f1e8a7b375787f62fc.setIcon(div_icon_7766c6ed9461f045de6751d4bb2bca8e);
+            
+    
+            var marker_3e07cb9b5552c4e9498a77b0cc87b5b8 = L.marker(
+                [43.36217760759893, -70.4692639619884],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_a9948f76bb6960808b54fa805be75921 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eKennebunkport WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_3e07cb9b5552c4e9498a77b0cc87b5b8.setIcon(div_icon_a9948f76bb6960808b54fa805be75921);
+            
+    
+            var marker_da1fadeb1ca3946d01729b9c2bafd468 = L.marker(
+                [43.26567825544776, -70.58928963123894],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_82fa8ecd3cac3175d84b835ade248f84 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eOgunquit WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_da1fadeb1ca3946d01729b9c2bafd468.setIcon(div_icon_82fa8ecd3cac3175d84b835ade248f84);
+            
+    
+            var marker_82630f1e8b316d6b9dd5b13886f925e9 = L.marker(
+                [43.50260251372503, -70.39823976931258],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_2f3a0a1477bbc1a07c2c88b2d0e5519c = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eOld Orchard Beach WPCF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_82630f1e8b316d6b9dd5b13886f925e9.setIcon(div_icon_2f3a0a1477bbc1a07c2c88b2d0e5519c);
+            
+    
+            var marker_0712294dda092e70728028c3433a501c = L.marker(
+                [43.413919577677476, -70.72494354660309],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_db039825c3f757661195026a53f40eff = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eSanford WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_0712294dda092e70728028c3433a501c.setIcon(div_icon_db039825c3f757661195026a53f40eff);
+            
+    
+            var marker_4fc100d6b350ecf6d7fad69ba62d0665 = L.marker(
+                [43.25416131665065, -70.84130939941514],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_1edd9b94f91e7a06aa08218aec3ea0f4 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eSomersworth WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_4fc100d6b350ecf6d7fad69ba62d0665.setIcon(div_icon_1edd9b94f91e7a06aa08218aec3ea0f4);
+            
+    
+            var marker_f7589035c643ff39811165ce9e317859 = L.marker(
+                [42.84071430407691, -70.92656322703948],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_d6c26d2b9be27675593c88261788d748 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eAmesbury Water Pollution Abatement Facility\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_f7589035c643ff39811165ce9e317859.setIcon(div_icon_d6c26d2b9be27675593c88261788d748);
+            
+    
+            var marker_b4e46001c6e7d520a1f66d341e79cba0 = L.marker(
+                [43.586771126253666, -70.30758739000672],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_fb961dc86ccbe535dc5883cc387a4bee = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eProuts Neck WPCF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b4e46001c6e7d520a1f66d341e79cba0.setIcon(div_icon_fb961dc86ccbe535dc5883cc387a4bee);
+            
+    
+            var marker_9d3c916aa4d9a9362d317d63e304887c = L.marker(
+                [43.07146923662683, -71.46239651169797],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_b3b8b275c90121e8691f6d0304ba3067 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eHooksett WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_9d3c916aa4d9a9362d317d63e304887c.setIcon(div_icon_b3b8b275c90121e8691f6d0304ba3067);
+            
+    
+            var marker_7f4a7ba10b941dd4d14000ce3317b6fa = L.marker(
+                [43.98060811146857, -71.11991599302827],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_f0b20aa852dc9f46e7c1b6185936fcb6 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eConway Village WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_7f4a7ba10b941dd4d14000ce3317b6fa.setIcon(div_icon_f0b20aa852dc9f46e7c1b6185936fcb6);
+            
+    
+            var marker_d4d383f7998eabfb7be0155cb1ccbaf4 = L.marker(
+                [43.083582461668335, -70.7959144865797],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_bb1470b93d97cdf616b6cfc44ca88d8e = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003ePease Development WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d4d383f7998eabfb7be0155cb1ccbaf4.setIcon(div_icon_bb1470b93d97cdf616b6cfc44ca88d8e);
+            
+    
+            var marker_6ed19055647662f3a612fbcafc0c73a1 = L.marker(
+                [42.84656456144511, -70.86330336937147],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_33fc2f9c0e2b45065e8e4d5636ba75e2 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eSalibury Dept of Public Works\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_6ed19055647662f3a612fbcafc0c73a1.setIcon(div_icon_33fc2f9c0e2b45065e8e4d5636ba75e2);
+            
+    
+            var marker_b8f219b0719fe63e55ca3e9f2db7f378 = L.marker(
+                [43.99725722354483, -71.82178230426429],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_7aa8c9a41c5b1c865856b56252c525ed = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eBristol WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b8f219b0719fe63e55ca3e9f2db7f378.setIcon(div_icon_7aa8c9a41c5b1c865856b56252c525ed);
+            
+    
+            var marker_bc1ec266b2edabd91ad74e0e5e5b9097 = L.marker(
+                [43.66530952959205, -70.28516015675936],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_d03645f9a9b9d0b9c26356069226c880 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eS Cape Elizabeth WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_bc1ec266b2edabd91ad74e0e5e5b9097.setIcon(div_icon_d03645f9a9b9d0b9c26356069226c880);
+            
+    
+            var marker_b4f8725740a96d1bb5fb9afa595a96ca = L.marker(
+                [43.22918949170961, -70.80875308632174],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_19f5edb6d6a9a8cf3531bb73da228ffa = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eS Berwick Sewage Plant\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b4f8725740a96d1bb5fb9afa595a96ca.setIcon(div_icon_19f5edb6d6a9a8cf3531bb73da228ffa);
+            
+    
+            var marker_b09ef8c4d7a8e6c6819f6337ae5821f0 = L.marker(
+                [43.300949876946675, -70.73501634430492],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_02d4d1dc775793d89d77b1169f4a32d5 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eN Berwick WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b09ef8c4d7a8e6c6819f6337ae5821f0.setIcon(div_icon_02d4d1dc775793d89d77b1169f4a32d5);
+            
+    
+            var marker_48d0baff0bbdd301f4f1ac49f4b276a6 = L.marker(
+                [43.23756124402018, -70.81559913625084],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_0031d0f65f369f694cbf3e8558e31dbc = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eRollinsford WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_48d0baff0bbdd301f4f1ac49f4b276a6.setIcon(div_icon_0031d0f65f369f694cbf3e8558e31dbc);
+            
+    
+            var marker_0351f850eea108619e183436aa593aeb = L.marker(
+                [43.6901820732823, -70.76298508287759],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_9e9b8feb4488d73a368d7281828cebe3 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eLimerick WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_0351f850eea108619e183436aa593aeb.setIcon(div_icon_9e9b8feb4488d73a368d7281828cebe3);
+            
+    
+            var marker_2197f71f6eddf03423ab8be9b5b8740f = L.marker(
+                [43.65659321177919, -70.19770660619223],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_6bb1a9e13b10b234d322d5f54db0a181 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003ePeaks Island Plant\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_2197f71f6eddf03423ab8be9b5b8740f.setIcon(div_icon_6bb1a9e13b10b234d322d5f54db0a181);
+            
+    
+            var marker_1addebdf4a294429d0144bdfe8951370 = L.marker(
+                [44.92859069450439, -74.07681403985036],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_f5334f31bd229203dee905c702c65f11 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eGrasslands Compost\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_1addebdf4a294429d0144bdfe8951370.setIcon(div_icon_f5334f31bd229203dee905c702c65f11);
+            
+    
+            var marker_f6b6982c6c22501cddd99432e8f9d329 = L.marker(
+                [44.99683801910851, -68.70439827976038],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_3e30642052c21f157000f37973cfac2f = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eJuniper Ridge Landfill\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_f6b6982c6c22501cddd99432e8f9d329.setIcon(div_icon_3e30642052c21f157000f37973cfac2f);
+            
+    
+            var marker_d43c8f99a43a419324fdb9b78d22cc0a = L.marker(
+                [44.905784490115764, -72.22459222393859],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_e1be1c61c9c6098b3c0296046345a9c6 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eWaste USA Landfill\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d43c8f99a43a419324fdb9b78d22cc0a.setIcon(div_icon_e1be1c61c9c6098b3c0296046345a9c6);
+            
+    
+            var marker_0ab14d87ab6ceacfdbe08105b1f418dc = L.marker(
+                [44.25902680930167, -71.63198838085364],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_d44c6b7512c4097c63908195a8973976 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eNCES Landfill\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_0ab14d87ab6ceacfdbe08105b1f418dc.setIcon(div_icon_d44c6b7512c4097c63908195a8973976);
+            
+    
+            var marker_937e1d9e61571f5b4988d289ec7ec3bb = L.marker(
+                [44.71885681720146, -69.85364914602133],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_4e4cf94855df27980f0e91ed3c3e9f8f = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eCrossroads Landfill\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_937e1d9e61571f5b4988d289ec7ec3bb.setIcon(div_icon_4e4cf94855df27980f0e91ed3c3e9f8f);
+            
+    
+            var marker_9eb40bb4fce3f2269c870eedc6229cc6 = L.marker(
+                [43.62924348083892, -71.6491681797604],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_5d7b63459821ef8f6a4b8e8fe7aa05c5 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eRMI Compost\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_9eb40bb4fce3f2269c870eedc6229cc6.setIcon(div_icon_5d7b63459821ef8f6a4b8e8fe7aa05c5);
+            
+    
+            var marker_251bc309ef7a810d93fdfd5876849a05 = L.marker(
+                [43.24927248976624, -70.97108255801214],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_5a405e61a7ef9675470ab530f7cdb45e = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eTurnkey Landfill\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_251bc309ef7a810d93fdfd5876849a05.setIcon(div_icon_5a405e61a7ef9675470ab530f7cdb45e);
+            
+    
+            var marker_efcf879b6ad1f54cf53dbb06759f2950 = L.marker(
+                [42.000069542336604, -71.49471786441781],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_0fff5e05a0e2e45586a34cd725ff98b5 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eWoonsocket Incinerator\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_efcf879b6ad1f54cf53dbb06759f2950.setIcon(div_icon_0fff5e05a0e2e45586a34cd725ff98b5);
+            
+    
+            var marker_dc16b06643da205536b2e07dbf85ffdb = L.marker(
+                [41.75319101040934, -71.44310187984561],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_7f6561a267f4ed8807c2b08bb7290ec2 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eVeolia Incineration\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_dc16b06643da205536b2e07dbf85ffdb.setIcon(div_icon_7f6561a267f4ed8807c2b08bb7290ec2);
+            
+    
+            var marker_451507dc752d273ed88bc5f9fc24676d = L.marker(
+                [44.77973204214782, -68.78332624238985],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_cb8177589408f6d0edbb6676f0bc28a1 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eBANGOR POLL ABATE FAC\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_451507dc752d273ed88bc5f9fc24676d.setIcon(div_icon_cb8177589408f6d0edbb6676f0bc28a1);
+            
+    
+            var marker_456bc3f6d3881b97806c963e617608be = L.marker(
+                [43.91693926928377, -69.94834698949306],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_919453dfe1602c1b2f38f7cf39c65f30 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eBRUNSWICK STP\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_456bc3f6d3881b97806c963e617608be.setIcon(div_icon_919453dfe1602c1b2f38f7cf39c65f30);
+            
+    
+            var marker_aa8c7973af9e1ce54639aeb3c3a96040 = L.marker(
+                [44.92675914969275, -68.64240010192123],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_189d963e0838fcef48ab4820f8bc9bea = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eOLD TOWN WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_aa8c7973af9e1ce54639aeb3c3a96040.setIcon(div_icon_189d963e0838fcef48ab4820f8bc9bea);
+            
+    
+            var marker_3e91ffa9ff9f947872022be9d2d60333 = L.marker(
+                [44.54019415383973, -70.51998149822388],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_e11e69be5c481638200fb9e11502da18 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eRUMFORD MEXICO S F\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_3e91ffa9ff9f947872022be9d2d60333.setIcon(div_icon_e11e69be5c481638200fb9e11502da18);
+            
+    
+            var marker_97db3d9c6341df76a057dba4c2ee6054 = L.marker(
+                [41.60675966601702, -70.62285032334968],
+                {
+  "interactive": false,
+}
+            ).addTo(feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b);
+        
+    
+            var div_icon_fc93e08fd859ba84e6df01998fbf0157 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9pt; white-space:nowrap;\u0027\u003eFALMOUTH WWTF\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_97db3d9c6341df76a057dba4c2ee6054.setIcon(div_icon_fc93e08fd859ba84e6df01998fbf0157);
+            
+    
+            feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b.addTo(map_6cadd35ae9a8cd69298472f5fdd18c76);
+        
+    
+            var layer_control_db95dfb4ceec727588709971f0774886_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_632d25f70fde836ea86cd2fa4a84a832,
+                },
+                overlays :  {
+                    "Crossroads \u2013 150 mile radius" : feature_group_bfde9c8f0f7ea2d06c810f03caa3b750,
+                    "Crossroads \u2013 100 mile radius" : feature_group_99041386c1f820b4161704b0671b13cd,
+                    "Sanford \u2013 150 mile radius" : feature_group_dee0094d1819937c9674d839e5ff145d,
+                    "Sanford \u2013 100 mile radius" : feature_group_f0ea1e7cab6960dcd477ae25ea09f50a,
+                    "Facilities" : feature_group_dc0831b526ac56d7bfdf9931dc6ee927,
+                    "Facility Labels" : feature_group_f5f50b23f119fcaffb2ffcf3657a7a3b,
+                },
+            };
+            let layer_control_db95dfb4ceec727588709971f0774886 = L.control.layers(
+                layer_control_db95dfb4ceec727588709971f0774886_layers.base_layers,
+                layer_control_db95dfb4ceec727588709971f0774886_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_6cadd35ae9a8cd69298472f5fdd18c76);
+
+        
+</script>
+</html>
